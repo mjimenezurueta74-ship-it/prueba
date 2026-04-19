@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>my hero wiki</title>
+        <link rel="icon" href="img/Site-logo.webp" type="image/png">
+        <link rel="stylesheet" href="estilos.css">
+
+
+    </head>
+    <body>
+        <header>
+    <div class="logo"><img src="img/Site-logo.webp" width="100"></div>
+    <nav>
+        <a href="#">Personajes</a>
+        <a href="#">Mundos</a>
+        <a href="#">Mangas</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Buscar...">
+      <button>🔍</button>
+    </div>
+</header>
+<section class="banner">
+    <img src="img/MHA.png" width="300">
+    <p>Disfruta de las mejores series y películas en esta plataforma estilo Netflix creada con HTML y CSS.</p>
+    <div>
+        <a href="https://www.crunchyroll.com/es/series/G6NQ5DWZ6/my-hero-academia?utm_medium=web&utm_source=share"><button class="btn-play">▶ Ver serie en Crunchyroll</button></a>
+        <a href="https://www.netflix.com/es/title/80135674?s=a&trkid=13747225&shareType=Title&Uuid=3af2a515-ba41-4b57-a7da-451110b15159&trg=cp&unifiedEntityldEncoded=Video%3A80135674&vlang=es"><button class="btn-info">▶ Ver serie en Netflix</button></a>
+    </div>
+</section>
+<div class="container">
+    <h1>Inicio</h1>
+
+    <div class="banners">
+        ¡Bienvenido! Nuestra historia continúa...
+    </div>
+
+    <div class="warning">
+        ¡Spoilers importantes a continuación, leed con <span>PRECAUCIÓN</span>! 
+        Por favor, consulta nuestras Normas y Políticas aquí.
+    </div>
+
+    <div class="grid">
+
+        <div class="card big">
+            <img src="img/mha24.jpg">
+            <div class="overlay">ANIME</div>
+        </div>
+
+        <div class="card wide">
+            <img src="img/nbu1bi.webp">
+            <div class="overlay">MANGA</div>
+        </div>
+
+        <div class="card">
+            <img src="img/My-Hero-Academia-Listas-Popularidad.jpg">
+            <div class="overlay">PERSONAJES</div>
+        </div>
+
+        <div class="card">
+            <img src="img/my-hero-academia-vigilantes-30030.jpg">
+            <div class="overlay">VIGILANTES</div>
+        </div>
+
+    </div>
+</div>
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2>⚠️ Página en prueba</h2>
+    <p>Esta página aún está en desarrollo. Algunas funciones pueden no estar disponibles.</p>
+
+    <label class="check">
+      <input type="checkbox" id="noMostrar">
+      No volver a mostrar
+    </label>
+
+    <button onclick="cerrarPopup()">Entendido</button>
+  </div>
+</div>
+<script>
+function cerrarPopup() {
+    const check = document.getElementById("noMostrar");
+
+    if (check.checked) {
+        localStorage.setItem("ocultarPopup", "true");
+    }
+
+    document.getElementById("popup").style.display = "none";
+}
+
+window.onload = function() {
+    if (localStorage.getItem("ocultarPopup") === "true") {
+        document.getElementById("popup").style.display = "none";
+    }
+};
+</script>
+
+    </body>
+</html>
